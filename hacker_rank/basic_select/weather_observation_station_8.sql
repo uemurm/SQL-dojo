@@ -1,0 +1,4 @@
+SELECT DISTINCT city
+FROM station
+WHERE LOWER(city) REGEXP '^[aeiou].*[aeiou]$'
+;
